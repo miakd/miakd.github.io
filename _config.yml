@@ -16,6 +16,7 @@
 # Name of website
 title: HOME
 bigimg: "/img/IMG_1629.JPG" 
+author: Mia Karisa Dawson
 
 # Short description of your site
 url: "http://miakd.github.io"
@@ -50,17 +51,17 @@ title-img:
 
 # Change all these values or delete the ones you don't want.
 # Important: you must keep the "name" parameter, everything else you can remove
-author:
-  name: Mia KD
-  email: "mkdawson@umbc.edu"
-  ORCID: 0009000157024367
-  google-scholar: C-PrzlQAAAAJ&hl
+##author:
+  ##name: Mia KD
+  ##email: "mkdawson@umbc.edu"
+  ##ORCID: 0009000157024367
+  ##google-scholar: C-PrzlQAAAAJ&hl
   #facebook: yourname  # eg. daattali
   #github: yourname
   #twitter: yourname
   #reddit: yourname    # eg. daattali
   #google-plus: +yourname   # eg. +DeanAttali or 109424658772469020925
-  linkedin: mia-karisa-dawson-951b31204
+  ##linkedin: mia-karisa-dawson-951b31204
   # eg. daattali
   #xing: yourname      # eg. daattali
   #stackoverflow: yourlink  # eg. "3943160/daattali"
@@ -69,18 +70,18 @@ author:
   #youtube: yourlink   # eg. user/daattali or channel/daattali
   #spotify: yourname   # eg. daattali
   #telephone: yourphone   # eg. +14159998888
-  bluesky: miakarisaa
+  ##bluesky: miakarisaa
 
 # Select which links to show in the footer
-footer-links-active:
+##footer-links-active:
   #rss: false
   #facebook: false
-  email: true
+  ##email: true
   #twitter: false
   #google-plus: false
   #github: false
   #reddit: false
-  linkedin: true
+  ##linkedin: true
   #xing: false
   #stackoverflow: false
   #snapchat: false
@@ -88,9 +89,9 @@ footer-links-active:
   #youtube: false
   #spotify: false
   #telephone: false
-  ORCID: true
-  google-scholar: true
-  bluesky: true
+  ##ORCID: true
+  ##google-scholar: true
+  ##bluesky: true
 
 # Select which share links to show in posts
 share-links-active:
@@ -102,6 +103,22 @@ share-links-active:
 # How to display the link to the website in the footer
 # Remove this if you don't want a link in the footer
 #url-pretty: "MyWebsite.com"  # eg. "deanattali.com/beautiful-jekyll"
+
+####Trying social links again
+social-network-links:
+  email: "mkdawson@umbc.edu"
+  linkedin: mia-karisa-dawson-951b31204
+  google-scholar: C-PrzlQAAAAJ&hl
+  ORCID: 0009000157024367
+  bluesky: miakarisaa
+  
+  #rss: true  # remove this line if you don't want to show an RSS link at the bottom
+  #facebook: deanattali
+  #github: daattali
+  #twitter: daattali
+  #patreon: DeanAttali
+  #youtube: "@daattali"
+  #whatsapp: 15551212
 
 # --- Misc --- #
 # Fill in your Disqus shortname (NOT the userid) if you want to support Disqus comments
