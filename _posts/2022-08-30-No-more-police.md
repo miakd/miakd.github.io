@@ -1,7 +1,7 @@
 ---
 layout: post
 title: No more police. A case for abolition.
-subtitle: An amazing book that cited my work!
+subtitle: An amazing book that quoted me!
 ---
 
 ![1](/img/Banner_image.png)
